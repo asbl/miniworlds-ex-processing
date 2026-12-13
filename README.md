@@ -1,7 +1,7 @@
 # miniworlds-Beispiel: Processing-Beispiele
 
 > **Automatisch erzeugt – nicht direkt bearbeiten.**
-> Änderungen gehören in [asbl/miniworlds_examples](https://github.com/asbl/miniworlds_examples/tree/da30d7a0217898eb62c661760454d9f3d759d54f/processing).
+> Änderungen gehören in [asbl/miniworlds_examples](https://github.com/asbl/miniworlds_examples/tree/ea65836aa0294f35d475a20173cda947c14e077d/processing).
 
 Kopie von `processing` (Kategorie `processing`). Der Stand dieses Repositorys wird nur durch einen Tag im Quellrepo aktualisiert.
 
@@ -16,4 +16,4 @@ Bei Beispielen mit `requirements.txt` stattdessen `python3 -m pip install -r req
 
 ## Lizenz
 
-MIT. Details in `LICENSE.md` sowie in mitgelieferten Lizenzdateien des Beispiels. Hinweise zu Medien: https://github.com/asbl/miniworlds_examples/blob/da30d7a0217898eb62c661760454d9f3d759d54f/ASSET_LICENSES.md
+MIT. Details in `LICENSE.md` sowie in mitgelieferten Lizenzdateien des Beispiels. Hinweise zu Medien: https://github.com/asbl/miniworlds_examples/blob/ea65836aa0294f35d475a20173cda947c14e077d/ASSET_LICENSES.md
